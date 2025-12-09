@@ -44,8 +44,8 @@ class _EntryViewState extends State<EntryView> {
     return Scaffold(
       backgroundColor: Colors.black,
       body: SafeArea(
-        child: BlocProvider(
-          create: (context) => entryBloc,
+        child: BlocProvider.value(
+          value: entryBloc,
           child: BlocListener<EntryBloc, EntryState>(
             listener: (context, state) async {
               if (state is NavigateToChatRoom) {

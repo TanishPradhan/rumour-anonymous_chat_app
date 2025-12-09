@@ -41,8 +41,8 @@ class _ChatViewState extends State<ChatView> {
     return Scaffold(
       resizeToAvoidBottomInset: true,
       body: SafeArea(
-        child: BlocProvider(
-          create: (context) => chatBloc,
+        child: BlocProvider.value(
+          value: chatBloc,
           child: BlocBuilder<ChatBloc, ChatState>(
             builder: (context, state) {
               if (state.items != null && state.items!.isNotEmpty) {
