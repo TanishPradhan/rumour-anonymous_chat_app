@@ -108,20 +108,20 @@ Rumour uses two top-level Firestore collections:
 
 rooms (collection)
 └── {roomId}
-    ├── room_id: string (UUID)
-    ├── room_code: string (6-digit)
-    ├── room_name: string
-    ├── user_id: string
-    ├── created_at: Timestamp
-    └── last_message_at: Timestamp
+├── room_id: string (UUID)
+├── room_code: string (6-digit)
+├── room_name: string
+├── user_id: string
+├── created_at: Timestamp
+└── last_message_at: Timestamp
 
 messages (collection)
 └── {messageId}
-    ├── room_id: string (roomCode)
-    ├── user_id: string
-    ├── user_name: string
-    ├── text: string
-    └── created_at: Timestamp
+├── room_id: string (roomCode)
+├── user_id: string
+├── user_name: string
+├── text: string
+└── created_at: Timestamp
 
 ---
 
